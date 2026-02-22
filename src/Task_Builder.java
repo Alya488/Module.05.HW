@@ -98,7 +98,7 @@ public class Task_Builder {
         System.out.println(textReport.getResult());
 
         IReportBuilder htmlBuilder = new HtmlReportBuilder();
-        director.constructReport(htmlBuilder, "header", "content", "footer");
+        director.constructReport(htmlBuilder, "header1", "content1", "footer1");
         Report htmlReport = htmlBuilder.getReport();
         System.out.println(htmlReport.getResult());
     }

@@ -68,7 +68,7 @@ public class Task_Singleton {
 
         System.out.println( (config1 == config2));
 
-        config1.setSetting("theme", "dark");
+        config1.setSetting("Theme", "dark");
         config1.setSetting("language", "ru");
         config1.saveToFile("config.txt");
 
